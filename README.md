@@ -1,6 +1,8 @@
 # 🛍️ Shoply - Modern E-Commerce Frontend Application
 
 Shoply is a fully responsive, modern e-commerce frontend web application built with **React.js**. It provides a seamless shopping experience with smooth page transitions, dynamic product routing, and a beautiful UI styled with Tailwind CSS.
+Live Link : https://shoply-ashen.vercel.app/
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/464cf8d1-db92-451c-8a5d-4b0ec29e40c7" />
 
 ## ✨ Features
 
